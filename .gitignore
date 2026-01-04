@@ -1,0 +1,21 @@
+# history 
+*.log
+*.tmp
+.DS_Store
+node_modules/   
+.env
+.env.local
+
+.history
+.vscode
+
+# media files
+media/
+*/media/
+
+# venv 
+venv/
+__pycache__/
+*.pyc
+*/venv/
+*/__pycache__/
